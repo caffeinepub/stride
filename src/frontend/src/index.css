@@ -1,0 +1,105 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --primary: 0.28 0.06 155;
+    --primary-foreground: 0.985 0 0;
+    --background: 0.96 0.018 88;
+    --foreground: 0.16 0 0;
+    --card: 1 0 0;
+    --card-foreground: 0.16 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.16 0 0;
+    --accent: 0.55 0.1 175;
+    --accent-foreground: 0.985 0 0;
+    --secondary: 0.93 0.02 88;
+    --secondary-foreground: 0.28 0.06 155;
+    --muted: 0.91 0.015 88;
+    --muted-foreground: 0.5 0.02 155;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.9 0.01 88;
+    --input: 0.88 0.015 88;
+    --ring: 0.55 0.1 175;
+    --chart-1: 0.6 0.1 155;
+    --chart-2: 0.55 0.1 175;
+    --chart-3: 0.65 0.12 45;
+    --chart-4: 0.76 0.09 75;
+    --chart-5: 0.6 0.05 155;
+    --sidebar: 0.28 0.06 155;
+    --sidebar-foreground: 0.985 0 0;
+    --sidebar-primary: 0.55 0.1 175;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.35 0.05 155;
+    --sidebar-accent-foreground: 0.985 0 0;
+    --sidebar-border: 0.4 0.04 155;
+    --sidebar-ring: 0.55 0.1 175;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+}
+
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+@keyframes radar-pulse-2 {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+@keyframes radar-pulse-3 {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+.radar-ring-1 {
+  animation: radar-pulse 3s ease-out infinite;
+}
+.radar-ring-2 {
+  animation: radar-pulse-2 3s ease-out 1s infinite;
+}
+.radar-ring-3 {
+  animation: radar-pulse-3 3s ease-out 2s infinite;
+}
+
+@keyframes chaperone-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 oklch(0.55 0.1 175 / 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 12px oklch(0.55 0.1 175 / 0);
+  }
+}
+.chaperone-pulse {
+  animation: chaperone-pulse 2s ease-in-out infinite;
+}
